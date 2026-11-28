@@ -1,0 +1,27 @@
+.cookie-banner[hidden], .cookie-banner [hidden], [data-cookie-settings][hidden], .enquiry-status[hidden] { display: none !important; }
+.cookie-banner { position: fixed; z-index: 10000; inset: auto 0 0; padding: 0; margin: 0; max-height: 80vh; overflow-y: auto; color: #203648; background: #fff; border-top: 3px solid #9b3a22; box-shadow: 0 -5px 24px #0002; text-align: left; }
+.cookie-banner-inner { width: min(100%, 1120px); margin: 0 auto; padding: 22px 24px; }
+.cookie-banner h2 { margin: 0 0 8px; color: #203648; font-size: 1.2rem; }
+.cookie-banner p { margin: 7px 0; font-size: .95rem; line-height: 1.5; }
+.cookie-banner a { color: #87331f; text-decoration: underline; }
+.cookie-current:empty { display: none; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.cookie-choice { min-width: 175px; min-height: 44px; padding: 10px 18px; border: 2px solid #203648; border-radius: 4px; background: #203648; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.cookie-choice:hover { background: #354f63; border-color: #354f63; }
+.cookie-close { padding: 10px 12px; min-height: 44px; border: 0; background: transparent; color: #203648; text-decoration: underline; font: inherit; cursor: pointer; }
+.cookie-choice:focus-visible, .cookie-close:focus-visible, [data-cookie-settings]:focus-visible, .privacy-links a:focus-visible { outline: 3px solid #cc7722; outline-offset: 3px; }
+.privacy-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 22px; padding: 18px 24px; font-size: .9rem; }
+.privacy-links a, .privacy-links button { color: inherit; text-decoration: underline; }
+.privacy-links button { padding: 4px 0; border: 0; background: transparent; font: inherit; cursor: pointer; }
+.enquiry-status { margin: 18px 0; padding: 16px; border: 2px solid; border-radius: 6px; line-height: 1.6; }
+.enquiry-status-pending { color: #203648; background: #f0f5f8; }
+.enquiry-status-success { color: #175630; background: #eef9f1; }
+.enquiry-status-error { color: #8b2319; background: #fff4f1; }
+.enquiry-status:focus { outline: 3px solid #cc7722; outline-offset: 3px; }
+#roofing-enquiry button:disabled { cursor: default; opacity: .75; }
+.privacy-copy { max-width: 850px; margin: 0 auto; padding: 48px 24px; line-height: 1.75; }
+.privacy-copy h2 { margin: 28px 0 10px; font-size: 1.5rem; }
+.privacy-copy p, .privacy-copy ul { margin: 12px 0; }
+.privacy-copy ul { padding-left: 24px; }
+.privacy-copy a { text-decoration: underline; }
+@media (max-width: 480px) { .cookie-banner-inner { padding: 18px; } .cookie-choice { flex: 1 1 100%; width: 100%; } }

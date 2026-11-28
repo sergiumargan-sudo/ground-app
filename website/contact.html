@@ -30,6 +30,9 @@
   }
 }
 </script>
+  <script src="/js/contact-form.js" defer></script>
+  <link rel="stylesheet" href="/css/privacy-controls.css">
+  <script src="/js/analytics.js" defer></script>
 </head>
 <body>
 
@@ -114,7 +117,7 @@
 
     <div class="contact-form-wrap">
       <h2>Request a Free Quote</h2>
-      <form action="https://formspree.io/f/mgoqkarq" method="POST">
+      <form id="roofing-enquiry" action="https://formspree.io/f/mgoqkarq" method="POST" aria-describedby="enquiry-privacy">
         <input type="hidden" name="_subject" value="New Roofing Enquiry - SB Margan Roofing">
         <input type="hidden" name="_next" value="https://sbmarganroofing.uk/thank-you.html">
 
@@ -160,7 +163,9 @@
         </div>
 
         <button type="submit" class="btn btn-primary" style="width:100%;font-size:1rem;padding:14px;">Send Enquiry &rarr;</button>
+        <p id="enquiry-privacy" style="margin-top:16px;font-size:0.9rem;">We use your details to respond to your enquiry. Our form is processed by Formspree. <a href="/privacy.html">Read our privacy notice</a>.</p>
       </form>
+      <div id="enquiry-status" class="enquiry-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1" hidden></div>
     </div>
   </div>
 
@@ -221,6 +226,11 @@
     <div class="footer-bottom">
       <span>&copy; 2026 SB Margan Roofing. All rights reserved.</span>
       <span>Serving Birmingham &amp; the West Midlands</span>
+    </div>
+  
+    <div class="privacy-links">
+      <a href="/privacy.html">Privacy &amp; cookies</a>
+      <button type="button" data-cookie-settings hidden>Cookie settings</button>
     </div>
   </footer>
 
