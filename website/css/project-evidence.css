@@ -1,5 +1,5 @@
 /* Project photographs on existing service and area pages. */
-.project-evidence { margin: 36px 0; padding: 0; }
+.project-evidence { margin: 36px 0; padding: 0; scroll-margin-top: 180px; }
 .project-evidence-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));

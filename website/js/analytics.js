@@ -3,6 +3,7 @@
   'use strict';
 
   var MEASUREMENT_ID = 'G-GBYLT064XL';
+  var CONTAINER_ID = 'GTM-TWC5NKPD';
   var STORAGE_KEY = 'sbm-analytics-consent-v1';
   var PREFERENCE_LIFETIME = 180 * 24 * 60 * 60 * 1000;
   var choice = readChoice();
@@ -47,6 +48,18 @@
       page_referrer: safeUrl(document.referrer, true),
       page_title: document.title
     };
+  }
+
+  function measurementSettings() {
+    return Object.assign(pageDetails(), {
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      user_data: null,
+      cookie_expires: 365 * 24 * 60 * 60,
+      cookie_update: false,
+      cookie_flags: 'SameSite=Lax;Secure'
+    });
   }
 
   function consentState(accepted) {
@@ -97,25 +110,22 @@
       window.gtag('consent', 'default', consentState(false));
       window.gtag('set', 'ads_data_redaction', true);
       window.gtag('set', 'url_passthrough', false);
+      // New unified destinations can initialise before legacy config commands.
+      // Set safe shared defaults before the tag's lifecycle or script begins.
+      window.gtag('set', measurementSettings());
       window.gtag('consent', 'update', consentState(true));
       window.gtag('js', new Date());
       var script = document.createElement('script');
       script.async = true;
       script.referrerPolicy = 'no-referrer';
-      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + MEASUREMENT_ID;
+      script.src = 'https://www.googletagmanager.com/gtm.js?id=' + CONTAINER_ID;
       script.onload = function () { if (!hasConsent()) clearAnalyticsCookies(); };
       document.head.appendChild(script);
     } else {
+      window.gtag('set', measurementSettings());
       window.gtag('consent', 'update', consentState(true));
     }
-    window.gtag('config', MEASUREMENT_ID, Object.assign(pageDetails(), {
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
-      cookie_expires: 365 * 24 * 60 * 60,
-      cookie_update: false,
-      cookie_flags: 'SameSite=Lax;Secure'
-    }));
+    window.gtag('config', MEASUREMENT_ID, measurementSettings());
     if (!pageViewSent) {
       sendEvent('page_view');
       pageViewSent = true;
