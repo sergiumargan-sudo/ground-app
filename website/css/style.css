@@ -1686,3 +1686,28 @@ section { padding: 72px 20px; }
 }
 .how-item h3 { color: var(--navy); font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
 .how-item p { color: var(--text); font-size: 0.92rem; line-height: 1.65; margin: 0; }
+
+/* === DRYSEAL MANUFACTURER BROCHURE === */
+.brochure-card {
+  margin: 28px 0 32px;
+  padding: 24px;
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--orange);
+  border-radius: 10px;
+}
+.brochure-card h2 { margin: 8px 0 12px; font-size: 1.35rem; }
+.brochure-card .brochure-meta { color: var(--text-light); font-size: 0.88rem; margin: 12px 0 18px; }
+.brochure-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.brochure-card .btn-primary { color: var(--white); white-space: normal; }
+.brochure-link-note { display: block; font-size: 0.75rem; font-weight: 400; }
+.brochure-download { color: var(--navy); text-decoration: underline; font-weight: 700; }
+.brochure-actions a:focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .brochure-card { padding: 20px 16px; }
+  .brochure-actions { align-items: stretch; flex-direction: column; }
+  .brochure-actions .btn { width: 100%; text-align: center; }
+  .brochure-download { align-self: flex-start; }
+  .dryseal-features, .install-steps { grid-template-columns: 1fr; }
+}
+
