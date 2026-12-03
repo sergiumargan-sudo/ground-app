@@ -202,8 +202,7 @@
     banner.hidden = true;
     banner.innerHTML = '<div class="cookie-banner-inner">' +
       '<h2 id="cookie-heading" tabindex="-1">Your privacy choices</h2>' +
-      '<p>With your permission, we use Google Analytics cookies to understand website visits, enquiry submissions and taps on our phone number. Analytics is optional; you can use the website and contact us without it. We do not use advertising cookies.</p>' +
-      '<p><a href="/privacy.html">Read our privacy and cookie notice</a>. Change your choice any time using Cookie settings.</p>' +
+      '<p>Optional Google Analytics measures visits, enquiry submissions and phone taps. No advertising cookies. You can use the site either way. <a href="/privacy.html">Privacy &amp; cookies</a>.</p>' +
       '<p class="cookie-current" data-cookie-current></p>' +
       '<div class="cookie-actions"><button type="button" class="cookie-choice" data-cookie-accept>Accept analytics</button>' +
       '<button type="button" class="cookie-choice" data-cookie-reject>Reject analytics</button>' +

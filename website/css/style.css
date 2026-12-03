@@ -1,8 +1,9 @@
 :root {
   --navy: #0f3d6e;        /* logo deep roof blue */
   --navy-mid: #1a6aaf;    /* mid-blue for gradients */
-  --orange: #2898d0;      /* logo bright sky blue — replaces orange throughout */
-  --orange-dark: #1c7eb8; /* hover/active state */
+  --orange: #126fa0;      /* accessible blue for text and buttons on light surfaces */
+  --orange-dark: #0c5982; /* hover/active state */
+  --accent-on-dark: #9adaff;
   --text: #1e2a38;
   --text-light: #607080;
   --bg-light: #f1f7fc;
@@ -121,7 +122,8 @@ img { max-width: 100%; height: auto; display: block; }
   z-index: 100;
 }
 
-.main-nav li:hover .dropdown-menu { display: block; }
+.main-nav li:hover .dropdown-menu,
+.main-nav li:focus-within .dropdown-menu { display: block; }
 
 .main-nav .dropdown-menu li a {
   color: var(--text);
@@ -339,7 +341,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 /* ===== TRUST BAR ===== */
-/* Navy background with sky-blue numbers — matches logo palette exactly */
+/* Navy background with a contrasting light-blue accent. */
 .trust-bar {
   background: var(--navy);
   color: var(--white);
@@ -1711,3 +1713,50 @@ section { padding: 72px 20px; }
   .dryseal-features, .install-steps { grid-template-columns: 1fr; }
 }
 
+
+
+/* Contrasting accents on the existing navy surfaces. */
+.logo .sb, .header-phone, .header-phone:hover,
+.trust-bar-item strong, .trust-badge .icon,
+.footer-col ul li a:hover, .footer-contact-item .icon,
+.breadcrumb .current, .breadcrumb a:hover,
+.rc-author, .installer-badge span { color: var(--accent-on-dark); }
+.rc-dot.active { background: var(--accent-on-dark); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+.site-header a:focus-visible, .site-header button:focus-visible,
+.site-footer a:focus-visible, .hero a:focus-visible { outline-color: var(--white); }
+
+/* The first photo is usable without JavaScript; the others load only when due. */
+.hero-motion-toggle { position: absolute; z-index: 3; right: 16px; bottom: 12px; min-height: 44px; padding: 8px 12px; border: 1px solid #fff; border-radius: 4px; background: #0f3d6ee6; color: #fff; font: inherit; font-size: .8rem; cursor: pointer; }
+.hero-motion-toggle[hidden] { display: none; }
+.hero-motion-toggle:focus-visible { outline-color: #fff; }
+
+/* Hover/focus survives hosting URL rewriting and needs no inline event handlers. */
+.area-directory-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 24px; }
+.area-directory-grid > a[href^="/areas/"]:hover,
+.area-directory-grid > a[href^="/areas/"]:focus-visible { transform: translateX(4px); }
+
+/* No remote thumbnail, iframe or YouTube request until the visitor loads the video. */
+.video-facade { background: var(--navy); color: #fff; }
+.video-prompt { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; padding: 20px; text-align: center; }
+.video-prompt p { color: #fff; margin: 0; font-weight: 600; }
+.video-prompt button { min-height: 44px; white-space: normal; }
+.video-prompt button:focus-visible { outline-color: #fff; }
+.video-privacy-note { font-size: .875rem; }
+.video-privacy-note a { text-decoration: underline; }
+
+.mobile-contact-bar { display: none; }
+@media (max-width: 768px) {
+  html { scroll-padding-bottom: calc(var(--mobile-contact-height, 68px) + var(--cookie-banner-height, 0px) + 12px); }
+  body.has-mobile-contact { padding-bottom: calc(var(--mobile-contact-height, 68px) + var(--cookie-banner-height, 0px)); }
+  .mobile-contact-bar { display: flex; gap: 8px; position: fixed; z-index: 9000; left: 0; right: 0; bottom: var(--cookie-banner-height, 0px); padding: 8px 12px max(8px, env(safe-area-inset-bottom)); background: var(--navy); box-shadow: 0 -2px 12px #0002; }
+  .mobile-contact-bar a { display: flex; align-items: center; justify-content: center; flex: 1 1 0; min-width: 0; min-height: 44px; padding: 8px; border: 1px solid #fff; border-radius: 4px; background: #fff; color: var(--navy); font-size: .875rem; font-weight: 700; text-align: center; line-height: 1.3; }
+  .mobile-contact-bar a:last-child { background: var(--orange); color: #fff; }
+  .mobile-contact-bar a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .hero-motion-toggle { right: 12px; bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-slide, .rc-track, .rc-slide { animation: none !important; transition: none !important; }
+  .area-directory-grid > a[href^="/areas/"], .btn { transition: none !important; transform: none !important; }
+}

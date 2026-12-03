@@ -13,6 +13,7 @@
   <meta property="og:url" content="https://sbmarganroofing.uk/">
   <meta property="og:image" content="https://sbmarganroofing.uk/images/sb-margan-roofing.jpg">
   <link rel="stylesheet" href="/css/style.css">
+  <link rel="preload" as="image" href="/images/hero-slide-1.jpg" fetchpriority="high">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -108,19 +109,20 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-slideshow" aria-hidden="true">
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-1.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-2.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-3.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-4.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-5.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-6.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-7.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-8.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-9.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-10.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('/images/hero-slide-11.jpg')"></div>
+      <div class="hero-slide is-active" style="background-image:url('/images/hero-slide-1.jpg')"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-2.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-3.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-4.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-5.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-6.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-7.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-8.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-9.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-10.jpg"></div>
+      <div class="hero-slide" data-background="/images/hero-slide-11.jpg"></div>
     </div>
     <div class="hero-overlay"></div>
+    <button type="button" class="hero-motion-toggle" data-hero-pause hidden>Pause slideshow</button>
     <div class="container">
       <span class="hero-badge">Dryseal Approved Installer &middot; NVQ Level 2 Qualified</span>
       <h1>Roof Repairs &amp; Replacements in Birmingham</h1>
@@ -419,36 +421,8 @@
           <li><a href="/services/">All Services</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Areas</h4>
-        <ul>
-          <li><a href="/areas/birmingham.html">Birmingham</a></li>
-          <li><a href="/areas/quinton.html">Quinton</a></li>
-          <li><a href="/areas/northfield.html">Northfield</a></li>
-          <li><a href="/areas/harborne.html">Harborne</a></li>
-          <li><a href="/areas/halesowen.html">Halesowen</a></li>
-          <li><a href="/areas/selly-oak.html">Selly Oak</a></li>
-          <li><a href="/areas/solihull.html">Solihull</a></li>
-          <li><a href="/areas/shirley.html">Shirley</a></li>
-          <li><a href="/areas/redditch.html">Redditch</a></li>
-          <li><a href="/areas/bromsgrove.html">Bromsgrove</a></li>
-          <li><a href="/areas/droitwich.html">Droitwich</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Worcestershire</h4>
-        <ul>
-          <li><a href="/areas/ombersley.html">Ombersley</a></li>
-          <li><a href="/areas/wychbold.html">Wychbold</a></li>
-          <li><a href="/areas/stoke-prior.html">Stoke Prior</a></li>
-          <li><a href="/areas/hanbury.html">Hanbury</a></li>
-          <li><a href="/areas/hartlebury.html">Hartlebury</a></li>
-          <li><a href="/areas/chaddesley-corbett.html">Chaddesley Corbett</a></li>
-          <li><a href="/areas/upton-warren.html">Upton Warren</a></li>
-          <li><a href="/areas/cutnall-green.html">Cutnall Green</a></li>
-          <li><a href="/areas/">All Areas &rarr;</a></li>
-        </ul>
-      </div>
+      <div class="footer-col"><h4>Areas</h4><ul><li><a href="/areas/birmingham.html">Birmingham</a></li><li><a href="/areas/bromsgrove.html">Bromsgrove</a></li><li><a href="/areas/halesowen.html">Halesowen</a></li><li><a href="/areas/droitwich.html">Droitwich</a></li><li><a href="/areas/solihull.html">Solihull</a></li><li><a href="/areas/shirley.html">Shirley</a></li><li><a href="/areas/redditch.html">Redditch</a></li><li><a href="/areas/">All areas &rarr;</a></li></ul></div>
+      <div class="footer-col"><h4>South Birmingham</h4><ul><li><a href="/areas/northfield.html">Northfield</a></li><li><a href="/areas/kings-norton.html">Kings Norton</a></li><li><a href="/areas/stirchley.html">Stirchley</a></li><li><a href="/areas/selly-oak.html">Selly Oak</a></li><li><a href="/areas/quinton.html">Quinton</a></li><li><a href="/areas/harborne.html">Harborne</a></li><li><a href="/areas/kings-heath.html">Kings Heath</a></li><li><a href="/areas/bournville.html">Bournville</a></li></ul></div>
       <div class="footer-col">
         <h4>Contact</h4>
         <div class="footer-contact-item"><span class="icon">&#128222;</span><a href="tel:07580085430" style="color:rgba(255,255,255,0.7)">07580 085 430</a></div>
