@@ -43,11 +43,38 @@
   }
 
   function pageDetails() {
-    return {
+    return Object.assign({
       page_location: safeUrl(window.location.href, false),
       page_referrer: safeUrl(document.referrer, true),
       page_title: document.title
-    };
+    }, campaignDetails());
+  }
+
+  function campaignDetails() {
+    if (!hasConsent()) return {};
+    try {
+      var params = new URL(window.location.href).searchParams;
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign'];
+      if (keys.some(function (key) { return params.getAll(key).length !== 1; })) return {};
+      // Return fixed labels for approved campaign links, never arbitrary query values.
+      var approved = [
+        { source: 'google', medium: 'organic', name: 'gbp' },
+        { source: 'sbm_qa', medium: 'email', name: 'attribution_check_20261203' }
+      ];
+      for (var i = 0; i < approved.length; i += 1) {
+        var campaign = approved[i];
+        if (params.get('utm_source') === campaign.source &&
+            params.get('utm_medium') === campaign.medium &&
+            params.get('utm_campaign') === campaign.name) {
+          return {
+            campaign_source: campaign.source,
+            campaign_medium: campaign.medium,
+            campaign_name: campaign.name
+          };
+        }
+      }
+    } catch (error) { /* Invalid campaign URLs do not affect analytics or enquiries. */ }
+    return {};
   }
 
   function measurementSettings() {
