@@ -4,7 +4,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://sbmarganroofing.uk/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -28,7 +28,7 @@
   <!-- Portfolio -->
   <url>
     <loc>https://sbmarganroofing.uk/portfolio.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -51,14 +51,14 @@
 
   <url>
     <loc>https://sbmarganroofing.uk/services/tiled-roofing.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://sbmarganroofing.uk/services/guttering-fascias.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,7 +73,7 @@
   <!-- Areas Overview -->
   <url>
     <loc>https://sbmarganroofing.uk/areas/</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -81,7 +81,7 @@
   <!-- Individual Area Pages -->
   <url>
     <loc>https://sbmarganroofing.uk/areas/birmingham.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -309,7 +309,7 @@
 
   <url>
     <loc>https://sbmarganroofing.uk/areas/bournville.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -323,14 +323,21 @@
 
   <url>
     <loc>https://sbmarganroofing.uk/areas/kings-norton.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://sbmarganroofing.uk/areas/kings-heath.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sbmarganroofing.uk/areas/west-heath.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -338,7 +345,7 @@
   <!-- Additional service areas -->
   <url>
     <loc>https://sbmarganroofing.uk/areas/solihull.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -1732,6 +1732,21 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outlin
 .hero-motion-toggle:focus-visible { outline-color: #fff; }
 
 /* Hover/focus survives hosting URL rewriting and needs no inline event handlers. */
+
+.area-directory { padding-top: 40px; padding-bottom: 56px; }
+.area-directory > p { max-width: 68ch; }
+.area-directory h2 { color: var(--navy); margin: 36px 0 16px; scroll-margin-top: 180px; }
+.area-directory-grid > a { display: block; background: var(--bg-light); border-left: 4px solid var(--orange); padding: 22px; border-radius: 10px; transition: transform 0.2s; }
+.area-directory-grid h3 { color: var(--navy); margin-bottom: 6px; }
+.area-directory-grid p { font-size: .95rem; color: var(--text); }
+.directory-link { text-align: center; margin: 22px 0 0; font-weight: 600; }
+.directory-link a, .area-directory > p a, .contact-detail p a, .portfolio-caption strong a,
+.content-main p a:not(.btn), .content-main li a { text-decoration: underline; text-underline-offset: .18em; }
+.contact-detail p a { color: var(--orange-dark); }
+.content-main .service-link-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.content-main .service-link-card p { color: var(--text); font-size: .94rem; }
+.coverage-note { margin: 32px 0; padding: clamp(16px, 3vw, 28px); scroll-margin-top: 180px; background: var(--bg-light); border-left: 4px solid var(--orange); border-radius: var(--radius); }
+.coverage-note p:last-child { margin-bottom: 0; }
 .area-directory-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 24px; }
 .area-directory-grid > a[href^="/areas/"]:hover,
 .area-directory-grid > a[href^="/areas/"]:focus-visible { transform: translateX(4px); }

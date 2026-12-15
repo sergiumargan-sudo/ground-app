@@ -30,3 +30,17 @@
   .project-evidence-grid { grid-template-columns: 1fr; }
 }
 
+
+/* Pair a real project with its explanation and keep the entire roof in view. */
+.local-example { display: grid; grid-template-columns: minmax(180px, 35%) minmax(0, 1fr); gap: 24px; align-items: start; }
+.local-example .project-evidence-card img, .valley-steps .project-evidence-card img { height: auto; aspect-ratio: auto; }
+.local-example .project-evidence-card figcaption { font-size: .875rem; padding: 12px 16px; color: var(--navy); }
+.content-main .local-example h2:first-child { margin-top: 0; }
+.valley-case { margin-top: 0; }
+.valley-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.content-main .valley-steps h3 { margin: 0 0 8px; }
+.valley-steps p:last-child, .local-example p:last-child { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .local-example, .valley-steps { grid-template-columns: minmax(0, 1fr); }
+  .local-example .project-evidence-card { grid-row: 2; width: min(100%, 360px); justify-self: center; }
+}
