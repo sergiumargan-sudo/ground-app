@@ -1,6 +1,10 @@
 [build]
   publish = "website"
 
+# Keep links in the served HTML consistent with the sitemap and canonical tags.
+[build.processing.html]
+  pretty_urls = false
+
 [[headers]]
   for = "/*"
   [headers.values]
