@@ -1,6 +1,10 @@
 [build]
   publish = "website"
 
+# Keep links in the served HTML consistent with the sitemap and canonical tags.
+[build.processing.html]
+  pretty_urls = false
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -8,6 +12,13 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# Match only known page aliases. Keep directory indexes and assets untouched.
+[[redirects]]
+  from = "/services/flat-roofing"
+  to = "/services/flat-roofing.html"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/404"
