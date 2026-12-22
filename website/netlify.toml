@@ -13,6 +13,13 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "geolocation=(), microphone=(), camera=()"
 
+# Match only known page aliases. Keep directory indexes and assets untouched.
+[[redirects]]
+  from = "/services/flat-roofing"
+  to = "/services/flat-roofing.html"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/404"
   to = "/404.html"
